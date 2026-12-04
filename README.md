@@ -82,6 +82,13 @@ class AliZareshahi:
 | 🤖 [**aiparsa.ir**](https://aiparsa.ir/) | Parsa — RAG platform with semantic chunking & LLM propositioning |
 | 🗺️ [**geotajak.ir**](https://geotajak.ir/) | Web-based geospatial data management platform |
 
+### Selected engineering case studies
+
+| Project | Problem | Implementation | Evidence |
+|---|---|---|---|
+| [Pose2Sim GUI](https://github.com/0xzare/pose2sim) | Make an existing markerless motion-capture pipeline easier to start from a desktop. | GUI packaging and install documentation on top of the original Pose2Sim project. | The [GUI release build](https://github.com/0xzare/pose2sim/actions/runs/36120431774) and [Windows, macOS and Ubuntu build](https://github.com/0xzare/pose2sim/actions/runs/36120431868) passed. |
+| [Number OCR](https://github.com/0xzare/Number-OCR-with-Paddle) | Extract phone and SIM serial numbers from folders of images. | PaddleOCR batch processing with CPU/GPU options, per-image error handling and an Excel report. | [Usage and output schema](https://github.com/0xzare/Number-OCR-with-Paddle#output); no production accuracy claim. |
+
 ---
 
 ## 🐍 Contributions
